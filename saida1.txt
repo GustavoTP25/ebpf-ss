@@ -1,0 +1,2 @@
+char zeros[sizeof(diag)] = {0};
+bpf_probe_write_user((void *)(a->buf + off + NLMSG_HDR_LEN), zeros, sizeof(diag));
